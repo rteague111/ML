@@ -1,4 +1,5 @@
-# NOTE: This script uses Python 3.11.9
+# ENVIRONMENT NOTE: This script uses Python 3.11.9
+# The sk12onnx runtime wont run on the latest Python version
 
 import numpy as np
 import pandas as pd
