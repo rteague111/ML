@@ -1,3 +1,5 @@
+# NOTE: This script uses Python 3.11.9
+
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
